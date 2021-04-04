@@ -2,14 +2,14 @@
 
 The following pages are available:
 
-* Program prerequisites
+* [Program prerequisites](https://github.com/DouglasWebster/gdscript-to-restructured/wiki/prerequisites)
 
 * Guide to generating the GDScript docstrings
 
-* Instructions on creating the Godot project dump ready for creating the API documentation.
+* [Instructions on creating the Godot project dump ready for creating the API documentation](https://github.com/DouglasWebster/gdscript-to-restructured/wiki/create-ref-json).
 
 * Instruction on using the gdscript2rest tool.
 
-* A basic tutorial on creating a local Sphinx web site from your API documents 
+* [A basic tutorial on creating a local Sphinx web site from your API documents](https://github.com/DouglasWebster/gdscript-to-restructured/wiki/Creating-a-local-Sphinx-document-web-site)
 
 * Notes on how to create the local web site so it has the same look and feel as the Godot help pages.
