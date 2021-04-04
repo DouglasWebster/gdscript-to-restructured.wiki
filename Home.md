@@ -8,7 +8,7 @@ The following pages are available:
 
 * [Instructions on creating the Godot project dump ready for creating the API documentation](https://github.com/DouglasWebster/gdscript-to-restructured/wiki/create-ref-json).
 
-* Instruction on using the gdscript2rest tool.
+* [Instruction on using the gdscript2rest tool](https://github.com/DouglasWebster/gdscript-to-restructured/wiki/using-gdscript2rest).
 
 * [A basic tutorial on creating a local Sphinx web site from your API documents](https://github.com/DouglasWebster/gdscript-to-restructured/wiki/Creating-a-local-Sphinx-document-web-site)
 
