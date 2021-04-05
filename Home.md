@@ -4,7 +4,7 @@ The following pages are available:
 
 * [Program prerequisites](https://github.com/DouglasWebster/gdscript-to-restructured/wiki/prerequisites)
 
-* Guide to generating the GDScript docstrings
+* [Guide to generating the GDScript docstrings](https://github.com/DouglasWebster/gdscript-to-restructured/wiki/generating-docstrings)
 
 * [Instructions on creating the Godot project dump ready for creating the API documentation](https://github.com/DouglasWebster/gdscript-to-restructured/wiki/create-ref-json).
 
