@@ -6,7 +6,7 @@ The following two screen captures showing how it looks with the godot-design-pat
 
 ![Screenshot1](https://github.com/DouglasWebster/gdscript-to-restructured/blob/develop/Screenshots/Screenshot1png)
 
-![Screenshot2](![Screenshot1](https://github.com/DouglasWebster/gdscript-to-restructured/blob/develop/Screenshots/Screenshot2png))
+![Screenshot2](https://github.com/DouglasWebster/gdscript-to-restructured/blob/develop/Screenshots/Scrennshot2.png)
 
 This proved to be not too arduous a task as the Godot Docs repository is open source under the MIT licence so it was just a case of tweaking my conf.py file to match and to copy over the css and js.
 
