@@ -12,4 +12,4 @@ The following pages are available:
 
 * [A basic tutorial on creating a local Sphinx web site from your API documents](https://github.com/DouglasWebster/gdscript-to-restructured/wiki/Creating-a-local-Sphinx-document-web-site)
 
-* [Notes on how to create the local web site so it has the same look and feel as the Godot help pages].(https://github.com/DouglasWebster/gdscript-to-restructured/wiki/create_godot_clone)
+* [Notes on how to create the local web site so it has the same look and feel as the Godot help pages.](https://github.com/DouglasWebster/gdscript-to-restructured/wiki/create_godot_clone)
