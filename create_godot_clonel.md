@@ -2,9 +2,9 @@
 
 The Sphinx document created by following [the basic Sphinx tutorial](https://github.com/DouglasWebster/gdscript-to-restructured/wiki/Creating-a-local-Sphinx-document-web-site) gives a document with the look and feel of the default Sphinx theme (at the time of writing it is Alabaster).  Whilst this is a perfectly acceptable basic theme, one of my primary aims when converting the GDQuest document generator was to produce documentation with the look and feel of the Godot Document website.
 
-This proved to be not too arduous task as the Godot Docs repository is open source under the MIT licence so it was just a case of tweaking my  conf.py file to match and to copy over the css and js.
+This proved to be not too arduous a task as the Godot Docs repository is open source under the MIT licence so it was just a case of tweaking my conf.py file to match and to copy over the css and js.
 
-The main repository has a bare bones **docs** folder which can be copied as is to provide the required look and feel.
+The main repository has a bare bones **docs** folder which can be copied ***'as is'*** to provide the required look and feel.
 
 For those interested I'll detail the changes made as you may want to cherry pick parts for your project without copying the entire docs layout.
 
