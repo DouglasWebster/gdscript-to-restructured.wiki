@@ -97,4 +97,7 @@ With distinct references to your goodies and baddies scripts.
 
 Running generate_reference without any options will create a reference.json in the current working directory of all the GDScript files in the project.
 
-(I'm sorry Windows users but I haven't had time to try this out on a windows box yet.  Once I do I hope to update this to be all inclusive.  If any of you get it working on Windows before that the please let me know how you did it - or better still fork this wiki and update the documentation.)
+## Windows users
+ I have tried to convert the generate_reference.bat file to create the reStructuredText files in one go.  If you run `generate_reference.bat -h` then you should see the help documentation detailing usage and options.
+
+I find that this has to be run in a _cmd_ window; using a _Powershell_ window gives all sorts of error messages.  I'm not a big fan of windows so don't really know batch programming to any depth hence this is my best effort at creating a simple one step interface.  Anyone with the ability who want's to take it on and polish it up i.e get it working reliably, please feel free.
