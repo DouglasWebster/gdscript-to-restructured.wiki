@@ -6,7 +6,7 @@ The following pages are available:
 
 * [Guide to generating the GDScript docstrings](https://github.com/DouglasWebster/gdscript-to-restructured/wiki/generating-docstrings)
 
-* [Instructions on creating the Godot project dump ready for creating the API documentation](https://github.com/DouglasWebster/gdscript-to-restructured/wiki/create-ref-json).
+* [Instructions on creating the _re_**Structured**_Text_ files](https://github.com/DouglasWebster/gdscript-to-restructured/wiki/create-ref-json).
 
 * [Instruction on using the gdscript2rest tool](https://github.com/DouglasWebster/gdscript-to-restructured/wiki/using-gdscript2rest).
 
