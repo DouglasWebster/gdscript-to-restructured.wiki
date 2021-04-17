@@ -2,7 +2,7 @@
 
 [GDScript Docstring creation](https://github.com/DouglasWebster/gdscript-to-restructured/wiki/generating-docstrings)
 
-[Creating Godot Project Dump](https://github.com/DouglasWebster/gdscript-to-restructured/wiki/create-ref-json)
+[Createing _re_**Structured**_Text_ files](https://github.com/DouglasWebster/gdscript-to-restructured/wiki/create-ref-json)
 
 [Using the gdscript2rest tool](https://github.com/DouglasWebster/gdscript-to-restructured/wiki/using-gdscript2rest)
 
