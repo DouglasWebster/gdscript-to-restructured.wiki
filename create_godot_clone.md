@@ -4,9 +4,9 @@ The Sphinx document created by following [the basic Sphinx tutorial](https://git
 
 The following two screen captures showing how it looks with the godot-design-patterns code from GDQuest. 
 
-![Screenshot1](https://github.com/DouglasWebster/gdscript-to-restructured/blob/develop/Screenshots/Screenshot1png)
+![Screenshot1](https://github.com/DouglasWebster/gdscript-to-restructured/blob/develop/Screenshots/Screenshot1a.png)
 
-![Screenshot2](https://github.com/DouglasWebster/gdscript-to-restructured/blob/develop/Screenshots/Scrennshot2.png)
+![Screenshot2](https://github.com/DouglasWebster/gdscript-to-restructured/blob/develop/Screenshots/Scrennshot1b.png)
 
 This proved to be not too arduous a task as the Godot Docs repository is open source under the MIT licence so it was just a case of tweaking my conf.py file to match and to copy over the css and js.
 
