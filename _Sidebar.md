@@ -11,3 +11,5 @@
 [Creating the basic Sphinx documentation](https://github.com/DouglasWebster/gdscript-to-restructured/wiki/Creating-a-local-Sphinx-document-web-site)
 
 [Giving the Sphinx docs the Godot look and feel](https://github.com/DouglasWebster/gdscript-to-restructured/wiki/create_godot_clone)
+
+[Windows easy method](https://github.com/DouglasWebster/gdscript-to-restructured/wiki/q_and_d)
