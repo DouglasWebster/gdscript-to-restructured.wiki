@@ -20,7 +20,7 @@ sample-doc-project/
 ┗ generate_reference.bat
 ```
 
-Where the godot-scripts folder and generate-reference are copied either from the original or from this repository.
+Where the godot-scripts folder and generate-reference are copied either from this repository.
 
 The godot-scripts folder holds the scripts that will be temporarily imported into your Godot project to create the dump of the required project GDScript files.
 
