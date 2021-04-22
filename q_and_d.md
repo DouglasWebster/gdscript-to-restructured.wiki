@@ -34,9 +34,9 @@ If Godot starts then all is fine.  If not then entering _system environment_ in 
 
     You can deactive the enviroment with `deactivate`
 
-    Note:  The python environemt is purely a local child directory named with your choice of $env.  It hmust be activated from this parent directory for each new cmd window where you want to work with it. 
+    Note:  The python environemt is purely a local child directory named with your choice of $env.  It must be activated from its parent directory for each new cmd window where you want to work with it. 
 
-4. Download the modules you will need for the reStructuredText creation with 
+4. Download the modules you will need for the _re_**Structured**_Text_ creation with 
     ```
     pip install godot-api-refs gdscript2rest Pygments Sphinx sphinx-notfound-page sphinx-rtd-theme sphinx-tabs
     ```
@@ -45,7 +45,7 @@ If Godot starts then all is fine.  If not then entering _system environment_ in 
 
 6. Open the zip file and extract all the contents to your document project directory - we will delete the bits we don't want next.
 
-7. Delete the folders *gdscript-rest-maker* and *Screenshots* and the files *.gitignore LICENSE* and *README.md*
+7. Delete the folders `gdscript-rest-maker` and `Screenshots` and the files `.gitignore` `LICENSE` and `README.md`
 
 8. Test by typing 
     ```
@@ -89,20 +89,23 @@ If Godot starts then all is fine.  If not then entering _system environment_ in 
     
         This is a complex file that is set up to generate the Godot look and feel but all that is of real interest are the lines
 
-            project = 'some text" - change this to the name of your project'
-            copyright = ' copyright ' - change this to your copyright notice
-            author = 'some name' - change to the authors name
-            version = '0.1.0' - change to the current version number
+        `project = 'some text"` - change this to the name of your project
+
+        `copyright = ' copyright'` - change this to your copyright notice
+
+        `author = 'some name'` - change to the authors name
+
+        `version = '0.1.0'` - change to the current version number
     
         and further down, in the Options for HTML output, change
 
-            html_logo = "docs_logo.png" to point to the logo file you wish to use.
+       `html_logo = "docs_logo.png"` to point to the logo file you wish to use.
 
-    * Change index.rst in the source directory (not the API directory) to suit your needs.
+    * Change index.rst in the source directory (not the API directory) to suit your needs.  Refer to the Sphinx documentation on how to do this.
         
         The file copied over has defaults for Introduction, Standards and API but as created will only show the API on the webpage as the other sections are currently empty.
 
-14. If you change any of the settings in conf.py then the system needs to rebuild the documentation from scratch.  In the docs directory type the following commands
+14. If you change any of the settings in `conf.py` then the system needs to rebuild the documentation from scratch.  In the docs directory type the following commands
     ```
     make clean
     ```
