@@ -1,8 +1,10 @@
 [Introduction](https://github.com/DouglasWebster/gdscript-to-restructured/wiki)
 
+[Prerequisites](https://github.com/DouglasWebster/gdscript-to-restructured/wiki/prerequisites)
+
 [GDScript Docstring creation](https://github.com/DouglasWebster/gdscript-to-restructured/wiki/generating-docstrings)
 
-[Createing _re_**Structured**_Text_ files](https://github.com/DouglasWebster/gdscript-to-restructured/wiki/create-ref-json)
+[Creating _re_**Structured**_Text_ files](https://github.com/DouglasWebster/gdscript-to-restructured/wiki/create-ref-json)
 
 [Using the gdscript2rest tool](https://github.com/DouglasWebster/gdscript-to-restructured/wiki/using-gdscript2rest)
 
