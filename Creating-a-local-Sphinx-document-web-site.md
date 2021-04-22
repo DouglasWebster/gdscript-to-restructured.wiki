@@ -36,28 +36,9 @@ to generate the **godot_api_calls.json** which is required to create the referen
 
 Then create the reference.json file(s) required for your project with 
 ``` 
-./generate-reference path-to-your-godot-project -o docs/source
+./generate-reference path-to-your-godot-project -o docs/source/api -i
 ``` 
-which will give (***in my case using godot-design-patterns***) the following file structure with the 2 new JSON files required to generate the documentation:
-```
-sphinx-test/
-┣ docs/
-┃ ┣ source/
-┃ ┃ ┣ _static/
-┃ ┃ ┣ _templates/
-┃ ┃ ┗ conf.py
-┃ ┣ Makefile
-┃ ┗ make.bat
-┣ godot_api_calls.json
-┗ reference.json
-```
-
-
-The create the ***re*****Structured*****Text*** files with 
-```
-python -m gdscript2rest reference.json -p docs/source -i
-```
-The -i will overwrite the index file with one that globs all the created API files.  This should give the following files structure w.
+The -i will overwrite the index file with one that globs all the created API files.  This should give the following files structure.
 ```
 sphinx-test/
 ┣ docs/
@@ -65,16 +46,17 @@ sphinx-test/
 ┃ ┃ ┣ _static/
 ┃ ┃ ┣ _templates/
 ┃ ┃ ┣ BatteryEntity.rst
+┃ ┃ ┣ conf.py
+┃ ┃ ┣ index.rst
 ┃ ┃ ┣ Player.rst
 ┃ ┃ ┣ PlayerNoStates.rst
 ┃ ┃ ┣ PlayerState.rst
 ┃ ┃ ┣ PowerReceiver.rst
 ┃ ┃ ┣ PowerSource.rst
 ┃ ┃ ┣ PowerSystem.rst
+┃ ┃ ┣ reference.json
 ┃ ┃ ┣ State.rst
-┃ ┃ ┣ StateMachine.rst
-┃ ┃ ┣ conf.py
-┃ ┃ ┗ index.rst
+┃ ┃ ┗ StateMachine.rst
 ┃ ┣ Makefile
 ┃ ┗ make.bat
 ┣ godot_api_calls.json
@@ -108,16 +90,17 @@ sphinx-test/
 ┃ ┃ ┣ _static/
 ┃ ┃ ┣ _templates/
 ┃ ┃ ┣ BatteryEntity.rst
+┃ ┃ ┣ conf.py
+┃ ┃ ┣ index.rst
 ┃ ┃ ┣ Player.rst
 ┃ ┃ ┣ PlayerNoStates.rst
 ┃ ┃ ┣ PlayerState.rst
 ┃ ┃ ┣ PowerReceiver.rst
 ┃ ┃ ┣ PowerSource.rst
 ┃ ┃ ┣ PowerSystem.rst
+┃ ┃ ┣ reference.json
 ┃ ┃ ┣ State.rst
-┃ ┃ ┣ StateMachine.rst
-┃ ┃ ┣ conf.py
-┃ ┃ ┗ index.rst
+┃ ┃ ┗ StateMachine.rst
 ┃ ┣ Makefile
 ┃ ┗ make.bat
 ┣ godot_api_calls.json
