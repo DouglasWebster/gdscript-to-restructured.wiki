@@ -49,7 +49,7 @@ If Godot starts then all is fine.  If not then entering _system environment_ in 
 
 8. Test by typing 
     ```
-    generate_ref.bat
+    generate_reference.bat
     ``` 
     which should now bring up the help listing for generate_reference
 
